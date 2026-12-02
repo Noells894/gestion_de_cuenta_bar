@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Bar Bill Manager</string>
+    <string name="hint_cuenta">Enter bill amount</string>
+    <string name="hint_camarero">Waiter name (min. 3 chars)</string>
+    <string name="check_propina">Include tip</string>
+    <string name="porcentaje_propina">Tip: %d%%</string>
+    <string name="pago_efectivo">Cash</string>
+    <string name="pago_tarjeta">Card</string>
+    <string name="btn_calcular">Calculate</string>
+    <string name="resultado_inicial">Result</string>
+
+    <!-- Error messages -->
+    <string name="error_vacio">Error: Please enter the bill amount.</string>
+    <string name="error_formato">Error: Please enter a valid number.</string>
+    <string name="error_minimo">Error: The bill must be greater than 0.</string>
+    <string name="error_metodo_pago">Error: Please select a payment method.</string>
+
+    <!-- Final result -->
+    <string name="resultado_final">Total: %.2f €\nPayment method: %s\nRating: %.1f stars\nWaiter: %s</string>
+    <string name="sin_especificar">Not specified</string>
+</resources>
